@@ -1,0 +1,14 @@
+{
+  "gerado": "2026-12-07T14:25-03:00",
+  "fonte": "https://www.gtplanet.net/gran-turismo-7-daily-races-the-spirit-of-christmas-past-20261207/ · https://www.dg-edge.com/events/dailies · https://gtsh-rank.com/daily/",
+  "semanas": [
+    {
+      "semana": "2026-12-07",
+      "corridas": [
+        {"letra": "A", "pista": "Daytona International Speedway - Road Course", "carro": "Mazda Spirit Racing Roadster 12R '25", "voltas": 4, "pneus": "Sports Hard", "combustivel": "x1", "desgaste": "x1", "paradas": "nenhuma", "acerto": "travado", "bop": "BoP (H)", "largada": "lançada", "dica": "Só 4 voltas com carro único e acerto travado: a posição de largada decide muito. Capriche na classificação e sobreviva limpo à primeira curva.", "confirmada": true},
+        {"letra": "B", "pista": "Autodrome Lago Maggiore - Full Course Reverse", "carro": "Gr.4", "voltas": 4, "pneus": "Racing Medium", "combustivel": "x1", "desgaste": "x1", "paradas": "nenhuma", "acerto": "só balanço de freio", "bop": "BoP (M)", "largada": "lançada", "dica": "O Audi TT Cup segue forte; se não curte tração dianteira, o Huracán aparece em muitos dos melhores tempos.", "confirmada": true},
+        {"letra": "C", "pista": "Yas Marina Circuit", "carro": "Gr.3", "voltas": 12, "pneus": "Racing Medium, Racing Soft", "combustivel": "x3", "desgaste": "x4", "paradas": "troca de composto (RM e RS)", "acerto": "só balanço de freio", "bop": "BoP (M)", "largada": "lançada", "dica": "Precisa usar os dois compostos: umas 6 voltas de médio e o macio no fim. Carros de motor dianteiro tendem a render mais.", "confirmada": true}
+      ]
+    }
+  ]
+}
