@@ -1,13 +1,13 @@
 {
-  "gerado": "2026-12-07T14:25-03:00",
-  "fonte": "https://www.gtplanet.net/gran-turismo-7-daily-races-the-spirit-of-christmas-past-20261207/ · https://www.dg-edge.com/events/dailies · https://gtsh-rank.com/daily/",
+  "gerado": "2026-12-13T09:53-03:00",
+  "fonte": "https://www.dg-edge.com/events/dailies · https://gtsh-rank.com/daily/ · https://gt-gridstats.com/dailies",
   "semanas": [
     {
-      "semana": "2026-12-07",
+      "semana": "2026-12-14",
       "corridas": [
-        {"letra": "A", "pista": "Daytona International Speedway - Road Course", "carro": "Mazda Spirit Racing Roadster 12R '25", "voltas": 4, "pneus": "Sports Hard", "combustivel": "x1", "desgaste": "x1", "paradas": "nenhuma", "acerto": "travado", "bop": "BoP (H)", "largada": "lançada", "dica": "Só 4 voltas com carro único e acerto travado: a posição de largada decide muito. Capriche na classificação e sobreviva limpo à primeira curva.", "confirmada": true},
-        {"letra": "B", "pista": "Autodrome Lago Maggiore - Full Course Reverse", "carro": "Gr.4", "voltas": 4, "pneus": "Racing Medium", "combustivel": "x1", "desgaste": "x1", "paradas": "nenhuma", "acerto": "só balanço de freio", "bop": "BoP (M)", "largada": "lançada", "dica": "O Audi TT Cup segue forte; se não curte tração dianteira, o Huracán aparece em muitos dos melhores tempos.", "confirmada": true},
-        {"letra": "C", "pista": "Yas Marina Circuit", "carro": "Gr.3", "voltas": 12, "pneus": "Racing Medium, Racing Soft", "combustivel": "x3", "desgaste": "x4", "paradas": "troca de composto (RM e RS)", "acerto": "só balanço de freio", "bop": "BoP (M)", "largada": "lançada", "dica": "Precisa usar os dois compostos: umas 6 voltas de médio e o macio no fim. Carros de motor dianteiro tendem a render mais.", "confirmada": true}
+        {"letra": "A", "pista": "Autumn Ring", "carro": "", "voltas": 0, "pneus": "Sports Hard", "combustivel": "x1", "desgaste": "x1", "paradas": "nenhuma", "acerto": "travado", "bop": "BoP", "largada": "grid", "dica": "Largada parada e acerto travado: treine a saída para não patinar e chegue inteiro na 1ª curva. Com Sports Hard o grip é baixo, então freie reto e acelere aos poucos.", "confirmada": false},
+        {"letra": "B", "pista": "Brands Hatch - Grand Prix Circuit", "carro": "", "voltas": 0, "pneus": "Racing Hard", "combustivel": "x1", "desgaste": "x1", "paradas": "nenhuma", "acerto": "", "bop": "BoP", "largada": "lançada", "dica": "Racing Hard segura menos: freie mais cedo na descida da Paddock Hill e no grampo da Druids. Saia bem da Clearways, que abre a reta dos boxes.", "confirmada": false},
+        {"letra": "C", "pista": "Circuit de Barcelona-Catalunya - Grand Prix Layout No Chicane", "carro": "", "voltas": 0, "pneus": "Racing Medium, Racing Soft", "combustivel": "x2", "desgaste": "x4", "paradas": "troca de composto", "acerto": "", "bop": "BoP", "largada": "lançada", "dica": "Médio e macio são obrigatórios e o desgaste é x4: deixe o macio para um stint curto. Sem a chicane, a última curva é rápida; saia bem dela para ganhar na reta.", "confirmada": false}
       ]
     }
   ]
