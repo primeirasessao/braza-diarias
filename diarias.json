@@ -1,13 +1,13 @@
 {
-  "gerado": "2026-12-13T09:53-03:00",
-  "fonte": "https://www.dg-edge.com/events/dailies · https://gtsh-rank.com/daily/ · https://gt-gridstats.com/dailies",
+  "gerado": "2026-12-14T09:47:11-03:00",
+  "fonte": "https://www.dg-edge.com/events · https://gtsh-rank.com/daily/ · https://gt-gridstats.com/dailies",
   "semanas": [
     {
       "semana": "2026-12-14",
       "corridas": [
-        {"letra": "A", "pista": "Autumn Ring", "carro": "", "voltas": 0, "pneus": "Sports Hard", "combustivel": "x1", "desgaste": "x1", "paradas": "nenhuma", "acerto": "travado", "bop": "BoP", "largada": "grid", "dica": "Largada parada e acerto travado: treine a saída para não patinar e chegue inteiro na 1ª curva. Com Sports Hard o grip é baixo, então freie reto e acelere aos poucos.", "confirmada": false},
-        {"letra": "B", "pista": "Brands Hatch - Grand Prix Circuit", "carro": "", "voltas": 0, "pneus": "Racing Hard", "combustivel": "x1", "desgaste": "x1", "paradas": "nenhuma", "acerto": "", "bop": "BoP", "largada": "lançada", "dica": "Racing Hard segura menos: freie mais cedo na descida da Paddock Hill e no grampo da Druids. Saia bem da Clearways, que abre a reta dos boxes.", "confirmada": false},
-        {"letra": "C", "pista": "Circuit de Barcelona-Catalunya - Grand Prix Layout No Chicane", "carro": "", "voltas": 0, "pneus": "Racing Medium, Racing Soft", "combustivel": "x2", "desgaste": "x4", "paradas": "troca de composto", "acerto": "", "bop": "BoP", "largada": "lançada", "dica": "Médio e macio são obrigatórios e o desgaste é x4: deixe o macio para um stint curto. Sem a chicane, a última curva é rápida; saia bem dela para ganhar na reta.", "confirmada": false}
+        {"letra": "A", "pista": "Autumn Ring", "carro": "BMW M5 '05", "voltas": 6, "pneus": "Sports Hard", "combustivel": "x1", "desgaste": "x1", "paradas": "nenhuma", "acerto": "travado", "bop": "BoP", "largada": "grid", "dica": "Largada parada com um sedã pesado de tração traseira: dose o acelerador na saída e nas curvas lentas. Sports Hard tem pouco grip, então freie reto e não trave as rodas.", "confirmada": true},
+        {"letra": "B", "pista": "Brands Hatch - Grand Prix Circuit", "carro": "Gr.3", "voltas": 6, "pneus": "Racing Hard", "combustivel": "x1", "desgaste": "x1", "paradas": "nenhuma", "acerto": "livre", "bop": "BoP", "largada": "lançada", "dica": "Racing Hard demora a aquecer: cuidado na 1ª volta. Freie cedo na descida da Paddock Hill e no grampo da Druids, e saia bem da Clearways, que abre a reta dos boxes.", "confirmada": true},
+        {"letra": "C", "pista": "Circuit de Barcelona-Catalunya - Grand Prix Layout No Chicane", "carro": "Gr.4", "voltas": 11, "pneus": "Racing Medium, Racing Soft", "combustivel": "x2", "desgaste": "x4", "paradas": "troca de composto", "acerto": "livre", "bop": "BoP", "largada": "lançada", "dica": "Médio e macio são obrigatórios, com desgaste x4: o pit é certo. Use o macio no stint mais curto e poupe pneu nas curvas longas. Sem a chicane, saia bem da última curva para a reta.", "confirmada": true}
       ]
     }
   ]
