@@ -1,13 +1,55 @@
 {
-  "gerado": "2026-12-20T09:52:40-03:00",
-  "fonte": "https://www.dg-edge.com/events/dailies · https://gtsh-rank.com/daily/ · https://gt-gridstats.com/dailies",
+  "gerado": "2026-12-21T09:53:00-03:00",
+  "fonte": "https://dg-edge.com/events/dailies · https://gtsh-rank.com/daily/ · https://gt-gridstats.com/dailies",
   "semanas": [
     {
       "semana": "2026-12-21",
       "corridas": [
-        {"letra": "A", "pista": "SUGO International Racing Course", "carro": "", "voltas": 0, "pneus": "Comfort Soft", "combustivel": "x1", "desgaste": "x1", "paradas": "nenhuma", "acerto": "travado", "bop": "BoP", "largada": "grid", "dica": "Pneu Comfort tem pouco grip: freie cedo e reto, sem travar as rodas nas descidas. Na largada parada, dose o acelerador e capriche na saída da última curva para a reta.", "confirmada": false},
-        {"letra": "B", "pista": "Red Bull Ring", "carro": "", "voltas": 0, "pneus": "Racing Medium", "combustivel": "x1", "desgaste": "x1", "paradas": "nenhuma", "acerto": "", "bop": "BoP", "largada": "lançada", "dica": "Freie forte e reto nas curvas 1 e 3, que sobem e ajudam a parar o carro. Uma boa saída do grampo da 3 vale muito na reta seguinte. No miolo rápido, use a pista toda.", "confirmada": false},
-        {"letra": "C", "pista": "Autumn Ring - West", "carro": "", "voltas": 0, "pneus": "Racing Soft", "combustivel": "x2", "desgaste": "x4", "paradas": "1", "acerto": "", "bop": "BoP", "largada": "lançada", "dica": "Traçado novo: treine antes de entrar. Com desgaste x4 o macio cai rápido; poupe pneu nas curvas longas e faça a parada obrigatória perto do meio da prova.", "confirmada": false}
+        {
+          "letra": "A",
+          "pista": "SUGO International Racing Course",
+          "carro": "Toyota Prius Z Plug-in Hybrid '23",
+          "voltas": 4,
+          "pneus": "Comfort Soft",
+          "combustivel": "x1",
+          "desgaste": "x1",
+          "paradas": "nenhuma",
+          "acerto": "travado",
+          "bop": "BoP",
+          "largada": "grid",
+          "dica": "Prius pesado e pneu Comfort com pouco grip: freie cedo e reto, sem travar nas descidas, e capriche na saída da última curva para a reta. Só 4 voltas e largada parada: não patine na saída.",
+          "confirmada": true
+        },
+        {
+          "letra": "B",
+          "pista": "Red Bull Ring",
+          "carro": "Gr.4",
+          "voltas": 5,
+          "pneus": "Racing Medium",
+          "combustivel": "x1",
+          "desgaste": "x1",
+          "paradas": "nenhuma",
+          "acerto": "livre",
+          "bop": "BoP",
+          "largada": "lançada",
+          "dica": "5 voltas e largada lançada: não arrisque na volta 1. Freie forte e reto nas curvas 1 e 3, que sobem, e saia bem do grampo da 3 para pegar vácuo na reta. Acerto livre: menos asa ajuda.",
+          "confirmada": true
+        },
+        {
+          "letra": "C",
+          "pista": "Autumn Ring - West",
+          "carro": "Gr.3",
+          "voltas": 8,
+          "pneus": "Racing Soft",
+          "combustivel": "x2",
+          "desgaste": "x4",
+          "paradas": "1",
+          "acerto": "livre",
+          "bop": "BoP",
+          "largada": "lançada",
+          "dica": "Combustível x2 e desgaste x4 com 1 parada obrigatória: pare perto da metade e abasteça só o necessário. Traçado novo de 6,3 km: treine antes e poupe o macio nas curvas longas.",
+          "confirmada": true
+        }
       ]
     }
   ]
