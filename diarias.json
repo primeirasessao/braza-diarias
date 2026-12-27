@@ -1,30 +1,15 @@
 {
-  "gerado": "2026-12-21T09:53:00-03:00",
-  "fonte": "https://dg-edge.com/events/dailies · https://gtsh-rank.com/daily/ · https://gt-gridstats.com/dailies",
+  "gerado": "2026-12-27T09:47:00-03:00",
+  "fonte": "https://www.dg-edge.com/events/dailies · https://gtsh-rank.com/daily/ · https://gt-gridstats.com/dailies",
   "semanas": [
     {
-      "semana": "2026-12-21",
+      "semana": "2026-12-28",
       "corridas": [
         {
           "letra": "A",
-          "pista": "SUGO International Racing Course",
-          "carro": "Toyota Prius Z Plug-in Hybrid '23",
-          "voltas": 4,
-          "pneus": "Comfort Soft",
-          "combustivel": "x1",
-          "desgaste": "x1",
-          "paradas": "nenhuma",
-          "acerto": "travado",
-          "bop": "BoP",
-          "largada": "grid",
-          "dica": "Prius pesado e pneu Comfort com pouco grip: freie cedo e reto, sem travar nas descidas, e capriche na saída da última curva para a reta. Só 4 voltas e largada parada: não patine na saída.",
-          "confirmada": true
-        },
-        {
-          "letra": "B",
-          "pista": "Red Bull Ring",
-          "carro": "Gr.4",
-          "voltas": 5,
+          "pista": "Mount Panorama Motor Racing Circuit",
+          "carro": "",
+          "voltas": 0,
           "pneus": "Racing Medium",
           "combustivel": "x1",
           "desgaste": "x1",
@@ -32,23 +17,38 @@
           "acerto": "livre",
           "bop": "BoP",
           "largada": "lançada",
-          "dica": "5 voltas e largada lançada: não arrisque na volta 1. Freie forte e reto nas curvas 1 e 3, que sobem, e saia bem do grampo da 3 para pegar vácuo na reta. Acerto livre: menos asa ajuda.",
-          "confirmada": true
+          "dica": "Na subida, saia forte da Griffins Bend e da The Cutting. Na descida do Skyline, freie cedo e reto. Na Conrod Straight, use o vácuo e prepare a freada da chicane sem travar.",
+          "confirmada": false
         },
         {
-          "letra": "C",
-          "pista": "Autumn Ring - West",
-          "carro": "Gr.3",
-          "voltas": 8,
-          "pneus": "Racing Soft",
-          "combustivel": "x2",
-          "desgaste": "x4",
-          "paradas": "1",
+          "letra": "B",
+          "pista": "WeatherTech Raceway Laguna Seca",
+          "carro": "",
+          "voltas": 0,
+          "pneus": "Racing Medium",
+          "combustivel": "x1",
+          "desgaste": "x1",
+          "paradas": "nenhuma",
           "acerto": "livre",
           "bop": "BoP",
           "largada": "lançada",
-          "dica": "Combustível x2 e desgaste x4 com 1 parada obrigatória: pare perto da metade e abasteça só o necessário. Traçado novo de 6,3 km: treine antes e poupe o macio nas curvas longas.",
-          "confirmada": true
+          "dica": "No Saca-rolha, freie antes da crista com o carro reto e deixe descer. Saia bem da última curva para a reta e ataque na freada da curva 2, o melhor ponto de ultrapassagem.",
+          "confirmada": false
+        },
+        {
+          "letra": "C",
+          "pista": "Dragon Trail - Seaside",
+          "carro": "",
+          "voltas": 0,
+          "pneus": "Racing Hard, Racing Medium",
+          "combustivel": "x3",
+          "desgaste": "x6",
+          "paradas": "troca de composto",
+          "acerto": "livre",
+          "bop": "BoP",
+          "largada": "lançada",
+          "dica": "Duro e médio obrigatórios, com desgaste x6 e combustível x3: planeje a parada. Use o médio no stint mais curto, poupe pneu nas curvas rápidas e use mapa de combustível mais pobre.",
+          "confirmada": false
         }
       ]
     }
