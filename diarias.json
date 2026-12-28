@@ -1,6 +1,6 @@
 {
-  "gerado": "2026-12-27T09:47:00-03:00",
-  "fonte": "https://www.dg-edge.com/events/dailies · https://gtsh-rank.com/daily/ · https://gt-gridstats.com/dailies",
+  "gerado": "2026-12-28T09:47:00-03:00",
+  "fonte": "https://dg-edge.com/events/dailies · https://www.gtplanet.net/forum/threads/gt7-daily-race-discussion.404847/page-1806",
   "semanas": [
     {
       "semana": "2026-12-28",
@@ -8,8 +8,8 @@
         {
           "letra": "A",
           "pista": "Mount Panorama Motor Racing Circuit",
-          "carro": "",
-          "voltas": 0,
+          "carro": "Gr.4",
+          "voltas": 4,
           "pneus": "Racing Medium",
           "combustivel": "x1",
           "desgaste": "x1",
@@ -17,14 +17,14 @@
           "acerto": "livre",
           "bop": "BoP",
           "largada": "lançada",
-          "dica": "Na subida, saia forte da Griffins Bend e da The Cutting. Na descida do Skyline, freie cedo e reto. Na Conrod Straight, use o vácuo e prepare a freada da chicane sem travar.",
-          "confirmada": false
+          "dica": "Só 4 voltas: ganhe posição na Conrod com vácuo e na freada da chicane. Na descida do Skyline, freie cedo e reto. Acerto livre: tire um pouco de asa para a reta.",
+          "confirmada": true
         },
         {
           "letra": "B",
           "pista": "WeatherTech Raceway Laguna Seca",
-          "carro": "",
-          "voltas": 0,
+          "carro": "Gr.3",
+          "voltas": 6,
           "pneus": "Racing Medium",
           "combustivel": "x1",
           "desgaste": "x1",
@@ -33,13 +33,13 @@
           "bop": "BoP",
           "largada": "lançada",
           "dica": "No Saca-rolha, freie antes da crista com o carro reto e deixe descer. Saia bem da última curva para a reta e ataque na freada da curva 2, o melhor ponto de ultrapassagem.",
-          "confirmada": false
+          "confirmada": true
         },
         {
           "letra": "C",
           "pista": "Dragon Trail - Seaside",
-          "carro": "",
-          "voltas": 0,
+          "carro": "Gr.2",
+          "voltas": 14,
           "pneus": "Racing Hard, Racing Medium",
           "combustivel": "x3",
           "desgaste": "x6",
@@ -47,7 +47,57 @@
           "acerto": "livre",
           "bop": "BoP",
           "largada": "lançada",
-          "dica": "Duro e médio obrigatórios, com desgaste x6 e combustível x3: planeje a parada. Use o médio no stint mais curto, poupe pneu nas curvas rápidas e use mapa de combustível mais pobre.",
+          "dica": "Duro e médio obrigatórios: faça o stint longo de duro e o curto de médio. Com combustível x3 e desgaste x6, abasteça só o necessário e poupe pneu nas curvas rápidas.",
+          "confirmada": true
+        }
+      ]
+    },
+    {
+      "semana": "2027-01-04",
+      "corridas": [
+        {
+          "letra": "A",
+          "pista": "Special Stage Route X",
+          "carro": "",
+          "voltas": 0,
+          "pneus": "Sports Soft",
+          "combustivel": "x1",
+          "desgaste": "x1",
+          "paradas": "nenhuma",
+          "acerto": "livre",
+          "bop": "sem BoP",
+          "largada": "lançada",
+          "dica": "Sem BoP, acerto livre e NOS liberado: monte o carro para velocidade máxima, guarde o NOS para as retas longas e use o vácuo. Nas curvas inclinadas, trajetória limpa e pé firme.",
+          "confirmada": false
+        },
+        {
+          "letra": "B",
+          "pista": "Grand Valley - Highway 1 Reverse",
+          "carro": "",
+          "voltas": 0,
+          "pneus": "Racing Hard",
+          "combustivel": "x1",
+          "desgaste": "x1",
+          "paradas": "nenhuma",
+          "acerto": "livre",
+          "bop": "BoP",
+          "largada": "lançada",
+          "dica": "Pneu duro tem menos aderência, sobretudo frio: freie mais cedo na primeira volta. No sentido inverso os pontos de freada mudam, então treine o traçado antes de correr.",
+          "confirmada": false
+        },
+        {
+          "letra": "C",
+          "pista": "Circuit de Spa-Francorchamps",
+          "carro": "",
+          "voltas": 0,
+          "pneus": "Racing Medium, Intermediate, Heavy Wet",
+          "combustivel": "x2",
+          "desgaste": "x4",
+          "paradas": "1",
+          "acerto": "livre",
+          "bop": "BoP",
+          "largada": "lançada",
+          "dica": "Pneus de chuva no regulamento: fique de olho no radar e use a parada obrigatória para trocar de pneu se a pista molhar. Na Eau Rouge, acelere cedo só com o carro reto.",
           "confirmada": false
         }
       ]
